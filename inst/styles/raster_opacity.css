@@ -1,0 +1,4 @@
+/* adjust raster opacity in-browser rather than via R */
+canvas.leaflet-tile {
+  filter: opacity(var(--raster-opacity, 0.8)); /* match this value to slider initial value */
+}

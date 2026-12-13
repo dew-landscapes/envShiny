@@ -9,3 +9,12 @@ use_styles()
 \description{
 Also calls \code{shinyjs::useShinyjs()}. Needed for eg \code{map_card}'s raster opacity slider
 }
+\details{
+Current styles:
+\itemize{
+\item disabled_navtabs.css: Shows a 'not allowed' icon to the mouse cursor over tabs disabled by toggle_tab
+\item env-title-pane.css: Standardised green banner with spacing used in all apps
+\item inline-slider.css: Arranges the raster opacity sliderInput in map_card to better fit in the card footer
+\item raster_opacity.css & raster_opacity.js: Uses in-browser settings (instead of R) to modify rasters in map_cards
+}
+}
